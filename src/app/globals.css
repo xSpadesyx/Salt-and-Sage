@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #faf7f2;
+  --color-cream-dark: #f0ebe3;
+  --color-sage: #6b7c5e;
+  --color-sage-light: #8a9e7a;
+  --color-sage-dark: #4a5a3e;
+  --color-sage-muted: #e8ede4;
+  --color-tan: #c4a97d;
+  --color-tan-light: #dbc9a6;
+  --color-charcoal: #2c2c2c;
+  --color-charcoal-light: #4a4a4a;
+  --color-warm-white: #fffcf7;
+  --color-warm-gray: #8b8178;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+[data-theme="dark"] {
+  --color-cream: #1b1d1a;
+  --color-cream-dark: #232622;
+  --color-sage: #9ab18b;
+  --color-sage-light: #b2c7a3;
+  --color-sage-dark: #e2edd9;
+  --color-sage-muted: #313a2f;
+  --color-tan: #8f7651;
+  --color-tan-light: #d6bf98;
+  --color-charcoal: #f1ede6;
+  --color-charcoal-light: #d4cdc1;
+  --color-warm-white: #2a2e29;
+  --color-warm-gray: #b3ab9f;
+}
+
+body { background: var(--color-cream); color: var(--color-charcoal); font-family: var(--font-sans), system-ui, sans-serif; }
+.page-shell { margin-inline: auto; max-width: 72rem; padding-inline: 1rem; }
+@media (min-width: 640px) { .page-shell { padding-inline: 1.5rem; } }
+@media (min-width: 1024px) { .page-shell { padding-inline: 2rem; } }
+.section-pad-y { padding-block: 3.5rem; }
